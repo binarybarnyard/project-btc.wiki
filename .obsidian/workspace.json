@@ -1,0 +1,161 @@
+{
+  "main": {
+    "id": "b64f2d9b2252e2e2",
+    "type": "split",
+    "children": [
+      {
+        "id": "2578f7b4634dbac9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4396a0bb6068d12e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Project BTC/Project Management/Game Design Document.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "bb5b7969d469876f",
+    "type": "split",
+    "children": [
+      {
+        "id": "387f06a85ccced79",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "64fc98b2ec12afd9",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "2724d111be090885",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "a0882e2b47bf3070",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "711dfbe36ce65f7b",
+    "type": "split",
+    "children": [
+      {
+        "id": "6ee1b8b847b19efe",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5e7d233a2a24cc83",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Project BTC/Project Management/Game Design Document.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "01e0e81f8f0c8f39",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Project BTC/Project Management/Game Design Document.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "af8019558c66ea48",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              }
+            }
+          },
+          {
+            "id": "2f118a1957120cae",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Project BTC/Project Management/Game Design Document.md"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "4396a0bb6068d12e",
+  "lastOpenFiles": [
+    "Untitled.canvas",
+    "Project BTC/Locations/Sanctuaries/The Capital.md",
+    "Project BTC/Locations/Dungeons/Temple to an Unknown God.md",
+    "Project BTC/Locations/Dungeons/Corruption Dungeon.md",
+    "Project BTC/Locations/Dungeons/Decay Dungeon.md",
+    "Project BTC/Locations/Dungeons/Isolation Dungeon.md",
+    "Project BTC/Locations/Dungeons/Madness Dungeon.md",
+    "Project BTC/Locations/Dungeons/Paranoia Dungeon.md",
+    "Project BTC/Locations/Dungeons/Concept.md",
+    "Project BTC/Locations/Dungeons/Apartments (Random).md"
+  ]
+}

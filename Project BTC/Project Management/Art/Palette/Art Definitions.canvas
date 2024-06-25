@@ -1,0 +1,7 @@
+{
+	"nodes":[
+		{"id":"9a52cc8bd864b7bf","type":"file","file":"Pasted image 20240623211116.png","x":-1000,"y":-540,"width":400,"height":215},
+		{"id":"bcff4b85d98b81bd","x":-600,"y":-540,"width":250,"height":60,"type":"text","text":"Sizing:\n16x16\n"}
+	],
+	"edges":[]
+}
