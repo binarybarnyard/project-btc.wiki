@@ -19,6 +19,17 @@ This document outlines the coding standards for the Black Tie Cat project. Consi
 - **Variables**: camelCase (e.g., `currentHealth`).
 - **Constants**: PascalCase (e.g., `MaxHealth`). Constants should almost never be used. Use them only when a value is truly immutable and shared across multiple files.
 
+## Input Map Actions
+- **Naming Convention**: Use snake_case for Input Map actions.
+- **Reason**: Aligns with Godot's standard conventions and ensures consistency with engine features and documentation.
+
+### Example Input Map actions:
+- `move_up`
+- `move_down`
+- `move_left`
+- `move_right`
+- `jump`
+
 ## Indentation and Spacing
 
 - Use 1 tab for indentation.
