@@ -2,8 +2,7 @@
 
 ## 1. Title Page
 
-- **Title**: Black Tie Cat
-- **Subtitle**: The secret lives of virtual pets
+- **Title**: Project-BTC
 - **Author(s)**: Nicholas Larsen, aka Skathix
 - **Date**: June 18, 2024
 
