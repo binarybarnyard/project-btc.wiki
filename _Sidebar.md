@@ -1,6 +1,7 @@
 # Project Wiki
 
 ## Binary Barnyard
+* [Standards](Standards))
 * [Tips & Tricks](Tips-&-Tricks)
 * [July '24 Meetings](July-'24/Meetings)
   * [Session 0](July-'24/Meetings/Session-0)
