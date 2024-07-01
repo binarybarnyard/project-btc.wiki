@@ -3,11 +3,11 @@
 ## Binary Barnyard
 * [Standards](Standards))
 * [Tips & Tricks](Tips-&-Tricks)
-* [July '24 Meetings](July-'24/Meetings)
-  * [Session 0](July-'24/Meetings/Session-0)
-    * [Agenda](July-'24/Meetings/Session-0/Agenda)
-    * [Cheat Sheet](July-'24/Meetings/Session-0/Cheat-Sheet)
-    * [Notes](July-'24/Meetings/Session-0/Notes)
+* [July '24 Meetings](July-'24-Meetings)
+  * [Session 0](July-'24-Meetings/Session-0)
+    * [Agenda](July-'24-Meetings/Session-0/Agenda)
+    * [Cheat Sheet](July-'24-Meetings/Session-0/Cheat-Sheet)
+    * [Notes](July-'24-Meetings/Session-0/Notes)
 
 ## Project BTC
 * [BTC - Quest Log](BTC-Quest-Log)
