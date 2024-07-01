@@ -58,7 +58,7 @@
 * [Sanctuaries](Locations-Sanctuaries)
 
 #### Dungeons
-* [Apartments (Apartments-(Random))
+* [Apartments (Random)](Apartments-(Random))
 * [Concept](Concept)
 * [Corruption Dungeon](Corruption-Dungeon)
 * [Decay Dungeon](Decay-Dungeon)
