@@ -9,13 +9,13 @@
     * [Cheat Sheet](Session-0-Cheat-Sheet)
     * [Notes](Session-0-Notes)
 
-### Standards
-* [Coding Standards for Black Tie Cat](Standards/Coding-Standards-for-Black-Tie-Cat)
-* [Explanation of Folder Structure](Standards/Explanation-of-Folder-Structure)
-* [Game Design Document](Standards/Game-Design-Document)
-* [Github Branching Strategy](Standards/Github-Branching-Strategy)
+### [Standards](Binary-Barnyard-Standards)
+* [Coding Standards](Coding-Standards-for-Black-Tie-Cat)
+* [Folder Structure](Explanation-of-Folder-Structure)
+* [Game Design Document](BTC-Game-Design-Document)
+* [Github Flow Branching Strategy](Github-Branching-Strategy)
 
-## Project BTC
+## [Project BTC](#)
 * [BTC - Quest Log](BTC-Quest-Log)
 * [Characters](Characters)
 * [Environment](Environment)
@@ -28,63 +28,63 @@
   * [Enemies](Entities-Enemies)
 
 #### Bosses
-* [Basilisk](Characters/Entities/Bosses/Basilisk)
-* [Cthulhu](Characters/Entities/Bosses/Cthulhu)
-* [Doppelgänger](Characters/Entities/Bosses/Doppelgänger)
-* [Grim Reaper](Characters/Entities/Bosses/Grim-Reaper)
-* [Overlord](Characters/Entities/Bosses/Overlord)
-* [Skinwalkers](Characters/Entities/Bosses/Skinwalkers)
+* [Basilisk](Basilisk)
+* [Cthulhu](Cthulhu)
+* [Doppelgänger](Doppelgänger)
+* [Grim Reaper](Grim-Reaper)
+* [Overlord](Overlord)
+* [Skinwalkers](Skinwalkers)
 
 #### Enemies
-* [Basilisk Hatchling](Characters/Entities/Enemies/Basilisk-Hatchling)
-* [Deep One](Characters/Entities/Enemies/Deep-One)
-* [Ghoul](Characters/Entities/Enemies/Ghoul)
-* [Gremlin](Characters/Entities/Enemies/Gremlin)
-* [Night Gaunt](Characters/Entities/Enemies/Night-Gaunt)
-* [Paranoia Phantom](Characters/Entities/Enemies/Paranoia-Phantom)
-* [Rat King](Characters/Entities/Enemies/Rat-King)
-* [Reaper's Minion](Characters/Entities/Enemies/Reapers-Minion)
-* [Shadow Wraith](Characters/Entities/Enemies/Shadow-Wraith)
-* [Skinwalker Beast](Characters/Entities/Enemies/Skinwalker-Beast)
-* [Wendigo Spirit](Characters/Entities/Enemies/Wendigo-Spirit)
-* [Will-o'-the-Wisp](Characters/Entities/Enemies/Will-o-the-Wisp)
+* [Basilisk Hatchling](Basilisk-Hatchling)
+* [Deep One](Deep-One)
+* [Ghoul](Ghoul)
+* [Gremlin](Gremlin)
+* [Night Gaunt](Night-Gaunt)
+* [Paranoia Phantom](Paranoia-Phantom)
+* [Rat King](Rat-King)
+* [Reaper's Minion](Reapers-Minion)
+* [Shadow Wraith](Shadow-Wraith)
+* [Skinwalker Beast](Skinwalker-Beast)
+* [Wendigo Spirit](Wendigo-Spirit)
+* [Will-o'-the-Wisp](Will-o-the-Wisp)
 
 ### Environment
-* [Eerie Atmosphere](Environment/Eerie-Atmosphere)
-* [Unnamed Apocalypse](Environment/Unnamed-Apocalypse)
+* [Eerie Atmosphere](Eerie-Atmosphere)
+* [Unnamed Apocalypse](Unnamed-Apocalypse)
 
 ### Locations
 * [Dungeons](Locations-Dungeons)
 * [Sanctuaries](Locations-Sanctuaries)
 
 #### Dungeons
-* [Apartments (Random)](Locations/Dungeons/Apartments-(Random))
-* [Concept](Locations/Dungeons/Concept)
-* [Corruption Dungeon](Locations/Dungeons/Corruption-Dungeon)
-* [Decay Dungeon](Locations/Dungeons/Decay-Dungeon)
-* [Isolation Dungeon](Locations/Dungeons/Isolation-Dungeon)
-* [Madness Dungeon](Locations/Dungeons/Madness-Dungeon)
-* [Paranoia Dungeon](Locations/Dungeons/Paranoia-Dungeon)
-* [Temple to an Unknown God](Locations/Dungeons/Temple-to-an-Unknown-God)
-* [The Attic Above the Capital](Locations/Dungeons/The-Attic-Above-the-Capital)
-* [Upside Down Temple to an Unknown God](Locations/Dungeons/Upside-Down-Temple-to-an-Unknown-God)
+* [Apartments (Apartments-(Random))
+* [Concept](Concept)
+* [Corruption Dungeon](Corruption-Dungeon)
+* [Decay Dungeon](Decay-Dungeon)
+* [Isolation Dungeon](Isolation-Dungeon)
+* [Madness Dungeon](Madness-Dungeon)
+* [Paranoia Dungeon](Paranoia-Dungeon)
+* [Temple to an Unknown God](Temple-to-an-Unknown-God)
+* [The Attic Above the Capital](The-Attic-Above-the-Capital)
+* [Upside Down Temple to an Unknown God](Upside-Down-Temple-to-an-Unknown-God)
 
 #### Sanctuaries
-* [Her Apartment](Locations/Sanctuaries/Her-Apartment)
-* [Her Brother's Place](Locations/Sanctuaries/Her-Brothers-Place)
-* [Sanctuary to an Unknown God](Locations/Sanctuaries/Sanctuary-to-an-Unknown-God)
-* [The Capital](Locations/Sanctuaries/The-Capital)
+* [Her Apartment](Her-Apartment)
+* [Her Brother's Place](Her-Brothers-Place)
+* [Sanctuary to an Unknown God](Sanctuary-to-an-Unknown-God)
+* [The Capital](The-Capital)
 
 ### Project Management
-* [Art Music Generation Steps](Project-Management/Art-Music-Generation-Steps)
+* [Art Music Generation Steps](Art-Music-Generation-Steps)
 * [Phases](Project-Management-Phases)
 
 #### Phases
-* [Pre-Production](Project-Management/Phases/Pre-Production)
-  * [Assets Needed](Project-Management/Phases/Pre-Production/Assets-Needed)
-  * [Research & Planning](Project-Management/Phases/Pre-Production/Research-&-Planning)
+* [Pre-Production](Pre-Production)
+  * [Assets Needed](Assets-Needed)
+  * [Research & Planning](Research-&-Planning)
 
 #### Art
-* [Palette](Project-Management/Art/Palette)
+* [Palette](Palette)
   * [Art Definitions](Art-Definitions)
-  * [Untitled](Project-Management/Art/Palette/Untitled)
+  * [Untitled](Untitled)
