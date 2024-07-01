@@ -1,13 +1,19 @@
 # Project Wiki
 
 ## Binary Barnyard
-* [Standards](Standards))
+* [Standards](Binary-Barnyard-Standards)
 * [Tips & Tricks](Tips-&-Tricks)
-* [July '24 Meetings](July-'24-Meetings)
-  * [Session 0](July-'24-Meetings/Session-0)
-    * [Agenda](July-'24-Meetings/Session-0/Agenda)
-    * [Cheat Sheet](July-'24-Meetings/Session-0/Cheat-Sheet)
-    * [Notes](July-'24-Meetings/Session-0/Notes)
+* July '24
+  * Session 0
+    * [Agenda](Session-0-Agenda)
+    * [Cheat Sheet](Session-0-Cheat-Sheet)
+    * [Notes](Session-0-Notes)
+
+### Standards
+* [Coding Standards for Black Tie Cat](Standards/Coding-Standards-for-Black-Tie-Cat)
+* [Explanation of Folder Structure](Standards/Explanation-of-Folder-Structure)
+* [Game Design Document](Standards/Game-Design-Document)
+* [Github Branching Strategy](Standards/Github-Branching-Strategy)
 
 ## Project BTC
 * [BTC - Quest Log](BTC-Quest-Log)
@@ -17,9 +23,9 @@
 * [Project Management](Project-Management)
 
 ### Characters
-* [Entities](Characters/Entities)
-  * [Bosses](Characters/Entities/Bosses)
-  * [Enemies](Characters/Entities/Enemies)
+* [Entities](Characters-Entities)
+  * [Bosses](Entities-Bosses)
+  * [Enemies](Entities-Enemies)
 
 #### Bosses
 * [Basilisk](Characters/Entities/Bosses/Basilisk)
@@ -48,8 +54,8 @@
 * [Unnamed Apocalypse](Environment/Unnamed-Apocalypse)
 
 ### Locations
-* [Dungeons](Locations/Dungeons)
-* [Sanctuaries](Locations/Sanctuaries)
+* [Dungeons](Locations-Dungeons)
+* [Sanctuaries](Locations-Sanctuaries)
 
 #### Dungeons
 * [Apartments (Random)](Locations/Dungeons/Apartments-(Random))
@@ -71,12 +77,14 @@
 
 ### Project Management
 * [Art Music Generation Steps](Project-Management/Art-Music-Generation-Steps)
-* [Game Design Document](Project-Management/Game-Design-Document)
-* [Phases](Project-Management/Phases)
-  * [Pre-Production](Project-Management/Phases/Pre-Production)
-    * [Assets Needed](Project-Management/Phases/Pre-Production/Assets-Needed)
-    * [Research & Planning](Project-Management/Phases/Pre-Production/Research-&-Planning)
+* [Phases](Project-Management-Phases)
 
-### Art
+#### Phases
+* [Pre-Production](Project-Management/Phases/Pre-Production)
+  * [Assets Needed](Project-Management/Phases/Pre-Production/Assets-Needed)
+  * [Research & Planning](Project-Management/Phases/Pre-Production/Research-&-Planning)
+
+#### Art
 * [Palette](Project-Management/Art/Palette)
-  * [Art Definitions](Project-Management/Art/Palette/Art-Definitions)
+  * [Art Definitions](Art-Definitions)
+  * [Untitled](Project-Management/Art/Palette/Untitled)
