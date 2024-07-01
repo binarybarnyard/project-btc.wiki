@@ -17,7 +17,7 @@
       * Bosses
         * [Basilisk](Project%20BTC/Characters/Entities/Bosses/Basilisk.md)
         * [Cthulhu](Project%20BTC/Characters/Entities/Bosses/Cthulhu.md)
-        * [Doppelgänger](Project%20BTC/Characters/Entities/Bosses/Doppelgänger.md)
+        * [Doppelgänger](Project%20BTC/Characters/Entities/Bosses/Doppelg%C3%A4nger.md)
         * [Grim Reaper](Project%20BTC/Characters/Entities/Bosses/Grim%20Reaper.md)
         * [Overlord](Project%20BTC/Characters/Entities/Bosses/Overlord.md)
         * [Skinwalkers](Project%20BTC/Characters/Entities/Bosses/Skinwalkers.md)
@@ -53,7 +53,7 @@
       * [Upside Down Temple to an Unknown God](Project%20BTC/Locations/Dungeons/Upside%20Down%20Temple%20to%20an%20Unknown%20God.md)
     * Sanctuaries
       * [Her Apartment](Project%20BTC/Locations/Sanctuaries/Her%20Apartment.md)
-      * [Her Brother’s Place](Project%20BTC/Locations/Sanctuaries/Her%20Brother’s%20Place.md)
+      * [Her Brother’s Place](Project%20BTC/Locations/Sanctuaries/Her%20Brother%E2%80%99s%20Place.md)
       * [Sanctuary to an Unknown God](Project%20BTC/Locations/Sanctuaries/Sanctuary%20to%20an%20Unknown%20God.md)
       * [The Capital](Project%20BTC/Locations/Sanctuaries/The%20Capital.md)
   * Project Management
