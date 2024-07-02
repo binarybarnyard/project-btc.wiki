@@ -3,7 +3,7 @@
 | Enemy | Link |
 | --- | --- |
 | Doppelgänger (Boss) | [Doppelgänger](Doppelgänger) |
-| Paranoia Phantom | Paranoia%20Dungeon%205d70932d264746c0b0d69e5ed80d4598.md |
+| Paranoia Phantom | [Paranoia Phantom](Paranoia-Phantom) |
 | Will-o'-the-Wisp | Paranoia%20Dungeon%205d70932d264746c0b0d69e5ed80d4598.md |
 | Gremlin | Paranoia%20Dungeon%205d70932d264746c0b0d69e5ed80d4598.md |
 | Poltergeist | Paranoia%20Dungeon%205d70932d264746c0b0d69e5ed80d4598.md |
